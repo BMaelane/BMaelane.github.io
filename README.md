@@ -232,10 +232,13 @@ A Sprint Backlog is a real-time, actionable plan created by and for developers t
 
 ## Reflections: User Stories and Backlogs
 
-* **Collect:** We compiled feature requests and backlog items based on the core operational requirements of the Student Eats platform[cite: 8].
-* **Select:** We prioritized essential features into the product and sprint backlogs to focus strictly on delivering a functional Minimum Viable Product (MVP)[cite: 4].
-* **Reflect:** Managing the backlog helped us recognize scope creep early and re-align our daily workloads to match our realistic team capacity.
-* **Connect:** These backlogs directly link our high-level user stories to our daily stand-up tasks and Kanban tracking.
+* During the development of Student Eats, our team needed to organise feature requests and operational requirements to ensure that the platform addressed the needs of its users.
+
+* My responsibility was to help manage and prioritise backlog items to ensure that the team remained focused on delivering a functional Minimum Viable Product (MVP).
+
+* We collected feature requests, organised them into product and sprint backlogs, and prioritised essential features. I also used backlog management to identify potential scope creep and align daily tasks with our team's available capacity. These priorities were connected to user stories, daily stand-ups and Kanban tracking.
+
+* This approach helped the team maintain focus, manage workloads realistically and track development progress. It also ensured that our daily activities remained aligned with the project's main objectives and MVP requirements.
 
 ----
 ----
@@ -257,10 +260,14 @@ An agile logbook is a tracking tool used to record daily stand-ups, sprint plans
 <img width="1161" height="675" alt="A5" src="https://github.com/user-attachments/assets/d318258b-3952-4b5b-a155-400053225549" />
 
 ### Reflections: Agile Logbook
-* **Collect:** We tracked our daily team stand-ups and weekly sprint progression throughout the project timeline[cite: 9].
-* **Select:** We selected key highlights from our logbook entries to demonstrate consistent tracking and iterative problem-solving[cite: 4].
-* **Reflect:** Recording our stand-ups and retrospectives helped us catch communication bottlenecks early and hold each other accountable.
-* **Connect:** This logbook ties our entire team execution together, linking our initial Agile Team Charter and backlogs to our final deliverables.
+
+* Throughout the development of Student Eats, our team followed an Agile approach that required consistent communication, progress monitoring and collaboration.
+
+* We needed to document our daily team stand-ups and weekly sprint progression to maintain accountability and track the team's progress throughout the project.
+
+* We recorded our daily activities, stand-up discussions, sprint updates and retrospective reflections in the team logbook. We also selected important highlights from our entries to demonstrate how we monitored progress, identified communication bottlenecks and addressed challenges through iterative problem-solving.
+
+* Maintaining the logbook improved team accountability, encouraged consistent communication and helped us identify challenges early. It also provided a clear record of our project's development, connecting our initial Agile Team Charter and backlogs to the final project deliverables.
 
 ---
 ---
