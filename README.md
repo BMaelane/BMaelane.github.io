@@ -200,17 +200,27 @@ An Agile user story is a short, simple description of a software feature written
 
 ## Product Backlog
 
-A product backlog is a prioritized list of all required work, features, bug fixes, and improvements needed for a product.
+The product backlog was used to organise and prioritise the features required for the Student Eats platform. Items were ranked according to their importance to the core marketplace functionality, with essential features receiving higher priority.
 
 | Priority | Feature / Item ID | Description | Estimated Effort | Status |
 | :--- | :--- | :--- | :--- | :--- |
 | High | PB-01 | User Authentication & Role Selection (Buyer vs. Vendor) | 3 Days | Completed |
 | High | PB-02 | Food Item Listing & Menu Management Interface[cite: 8] | 4 Days | Completed |
 | Medium | PB-03 | Order Placement and Cart Functionality[cite: 8] | 3 Days | Completed |
-| Medium | PB-04 | Real-time Order Status Updates & Notifications | 2 Days | In Progress |
+| Medium | PB-04 | Real-time Order Status Updates & Notifications | 2 Days | Completed |
 | Low | PB-05 | Rating and Review System for Vendors | 2 Days | Backlog |
 
 ---
+## Backlog Prioritisation
+
+High Priority: Authentication and food listing were prioritised because they support user access and the main marketplace functionality.
+
+Medium Priority: Ordering and order status updates support the purchasing process and coordination between buyers and vendors.
+
+Low Priority: Vendor ratings and reviews were placed in the backlog as an additional feature beyond the core marketplace requirements.
+
+The backlog provided the team with a structured overview of the features, their estimated effort and implementation progress. It also helped guide sprint planning and maintain focus on the essential MVP requirements.
+
 
 ## Sprint Backlog
 
@@ -268,6 +278,14 @@ An agile logbook is a tracking tool used to record daily stand-ups, sprint plans
 <img width="1162" height="790" alt="A3" src="https://github.com/user-attachments/assets/b3a55875-4537-40b1-be0c-289e62a6d237" />
 <img width="1177" height="732" alt="A4" src="https://github.com/user-attachments/assets/7b61d7bb-97d4-4df2-9151-3b64ab865fd0" />
 <img width="1161" height="675" alt="A5" src="https://github.com/user-attachments/assets/d318258b-3952-4b5b-a155-400053225549" />
+
+---
+
+### Agile Logbook Evidence Summary
+
+The Agile logbook provided a record of the team's activities and progress throughout the Student Eats development timeline. Daily stand-ups helped team members communicate their completed tasks, planned activities and any challenges affecting their progress. Weekly sprint planning sessions were used to organise upcoming work and establish priorities.
+
+Sprint reviews allowed the team to examine completed functionality and assess development progress, while retrospectives provided opportunities to identify communication challenges and areas requiring improvement. Together, these records demonstrate how the team monitored its activities, maintained accountability and adapted its approach throughout the project.
 
 ### Reflections: Agile Logbook
 
