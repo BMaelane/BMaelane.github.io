@@ -137,32 +137,6 @@ I participated in a mock interview as part of my work readiness preparation to i
 
 ## User Stories and Tasks
 
-An Agile user story is a short, simple description of a software feature written from the end-user's perspective. For our project, we broke these down into specific operational tasks[cite: 4].
-
-### User Story 1: Student Food Listing
-* **As a:** student food vendor living in CPUT residence[cite: 8],
-* **I want to:** post and manage my homemade meal listings with prices and pickup times[cite: 8],
-* **So that:** potential buyers can easily see what food is available[cite: 8].
-
-**Task Breakdown:**
-* [x] Design the food listing form UI (Dish name, price, description, residence location).
-* [x] Implement backend database schema for food items.
-* [x] Connect form submission to the database so listings display on the feed.
-
-### User Story 2: Browsing and Ordering
-* **As a:** hungry student on campus or in residence[cite: 8],
-* **I want to:** browse available meals and place an order[cite: 8],
-* **So that:** I can purchase affordable food near me[cite: 8].
-
-**Task Breakdown:**
-* [x] Create a responsive home feed displaying active vendor listings.
-* [x] Build an ordering/cart mechanism for selected meals.
-* [x] Add status tracking for orders (Pending, Ready for Pickup, Completed).
-
----
-
-## User Stories and Tasks
-
 An Agile user story is a short, simple description of a software feature written from the end-user's perspective[cite: 4]. For the "Student Eats" platform at CPUT[cite: 8], we defined the following core user stories and tasks:
 
 ### User Story 1: Student Food Listing & Management
@@ -250,7 +224,7 @@ A Sprint Backlog is a real-time, actionable plan created by and for developers t
 
 ---
 
-## Reflections: User Stories and Backlogs
+## Reflections: Product Backlog Mangement
 
 * During the development of Student Eats, our team needed to organise feature requests and operational requirements to ensure that the platform addressed the needs of its users.
 
@@ -291,11 +265,11 @@ Sprint reviews allowed the team to examine completed functionality and assess de
 
 * Throughout the development of Student Eats, our team followed an Agile approach that required consistent communication, progress monitoring and collaboration.
 
-* We needed to document our daily team stand-ups and weekly sprint progression to maintain accountability and track the team's progress throughout the project.
+* My responsibility was to contribute to documenting team activities, monitoring sprint progress and ensuring that important discussions and development updates were recorded.
 
-* We recorded our daily activities, stand-up discussions, sprint updates and retrospective reflections in the team logbook. We also selected important highlights from our entries to demonstrate how we monitored progress, identified communication bottlenecks and addressed challenges through iterative problem-solving.
+* We recorded daily stand-ups, weekly sprint planning sessions, progress updates and retrospective discussions in our logbook. These records helped us monitor completed tasks, identify communication challenges and review areas that needed improvement.
 
-* Maintaining the logbook improved team accountability, encouraged consistent communication and helped us identify challenges early. It also provided a clear record of our project's development, connecting our initial Agile Team Charter and backlogs to the final project deliverables.
+* Maintaining the logbook helped improve team accountability, communication and visibility of development progress. It also provided documented evidence of how our team worked collaboratively and adapted throughout the Student Eats project, from initial planning to the final product.
 
 ---
 ---
