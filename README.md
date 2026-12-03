@@ -228,6 +228,16 @@ A Sprint Backlog is a real-time, actionable plan created by and for developers t
 <img width="807" height="862" alt="S4" src="https://github.com/user-attachments/assets/6cf5aab1-4649-4a4c-90cb-6a4044b012ea" />
 <img width="1057" height="816" alt="S5" src="https://github.com/user-attachments/assets/f057535e-1417-4b98-98d5-08549da28206" />
 
+### Reflection: Sprint Backlog
+
+*During the development of Student Eats, our team needed to organise development activities into manageable tasks to achieve our sprint goal of establishing the core marketplace MVP and food-listing functionality.
+
+*My responsibility, as part of the design and Agile coordination process, was to help ensure that sprint activities were clearly defined, allocated to the appropriate team members and aligned with our development objectives.
+
+*We divided the sprint work according to team responsibilities. The developer focused on database connections and the user schema, the designer worked on the vendor food-upload form, the Agile Lead managed Kanban tracking and daily stand-ups, while the tester conducted preliminary testing of form inputs and submission processes. We monitored these activities to identify outstanding tasks and address development challenges.
+
+*This approach gave the team a clearer understanding of individual responsibilities and helped coordinate development activities towards the sprint goal. It also improved task visibility, accountability and collaboration, allowing us to monitor progress and keep the development of the Student Eats MVP organised.
+
 ---
 
 ## Reflections: User Stories and Backlogs
